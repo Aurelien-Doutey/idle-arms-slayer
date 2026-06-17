@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef} from "react"
+import { Analytics } from '@vercel/analytics/react'
 import Weapon from "./components/weapons"
 import Hero from "./components/heroes"
 import "./App.css"
@@ -401,6 +402,7 @@ function App() {
 
     return (
         <div>
+            <Analytics />
             <link rel="icon" href="images/sword-yellow.svg"/>
 
             <h1>Idle Arms Slayer</h1>
