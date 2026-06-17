@@ -31,4 +31,3 @@ Idle Arms Slayer est un jeu idle/clicker développé avec React. Affrontez des m
 ```bash
 npm install
 npm run dev
->>>>>>> 2ff868433130275a94292f1a3845937157c4b798
