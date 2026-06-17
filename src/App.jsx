@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef} from "react"
+import { Analytics } from "@vercel/analytics/react"
 import Weapon from "./components/weapons"
 import Hero from "./components/heroes"
 import "./App.css"
@@ -508,6 +509,7 @@ function App() {
                     </button>
                 </div>
             )}
+            <Analytics />
         </div>
     )
 }
